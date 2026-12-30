@@ -22,8 +22,8 @@ Il faut seulement [Docker](https://docs.docker.com/get-docker/) et [Git](https:/
 ```sh
 git clone https://github.com/Aidge-in-space-hackathon/livrables.git && cd livrables
 docker build -t aidge-livrable .
-docker run --rm -v "${PWD}:/w" aidge-livrable make
-docker run --rm -it -v "${PWD}:/w" aidge-livrable sh bench.sh viveris-test root@192.168.0.13
+docker run --rm -v "${PWD}:/app" aidge-livrable make
+docker run --rm -it -v "${PWD}:/app" aidge-livrable sh bench.sh viveris-test root@192.168.0.13
 ```
 
 Avec l'ancien Windows PowerShell 5, taper les deux commandes de la première ligne séparément : il ne connaît pas `&&`.
@@ -36,7 +36,7 @@ Toutes les commandes des parties suivantes se tapent dans ce terminal, à la rac
 
 ```sh
 docker build -t aidge-livrable .
-docker run --rm -it -v "${PWD}:/w" aidge-livrable bash
+docker run --rm -it -v "${PWD}:/app" aidge-livrable bash
 ```
 
 **Ou directement sous Ubuntu 24.04** :

@@ -14,11 +14,11 @@ On Windows there is no local `make`, cross-compiler, qemu or verilator: run ever
 
 ```sh
 docker build -t aidge-livrable .
-docker run --rm -v "${PWD}:/w" aidge-livrable make             # build/encodeur_fpga, build/encodeur_cpu
-docker run --rm -v "${PWD}:/w" aidge-livrable make test        # no board: runs both encoders under qemu, cmp with exemples/reference_*.ais
-docker run --rm -v "${PWD}:/w" aidge-livrable make simulation  # Verilator, must print "TOUT EXACT" twice
-docker run --rm -v "${PWD}:/w" aidge-livrable make poids       # re-exports weights (downloads Kodak), must equal modele/*.bin
-docker run --rm -it -v "${PWD}:/w" aidge-livrable sh bench.sh viveris-test root@<board-ip>
+docker run --rm -v "${PWD}:/app" aidge-livrable make             # build/encodeur_fpga, build/encodeur_cpu
+docker run --rm -v "${PWD}:/app" aidge-livrable make test        # no board: runs both encoders under qemu, cmp with exemples/reference_*.ais
+docker run --rm -v "${PWD}:/app" aidge-livrable make simulation  # Verilator, must print "TOUT EXACT" twice
+docker run --rm -v "${PWD}:/app" aidge-livrable make poids       # re-exports weights (downloads Kodak), must equal modele/*.bin
+docker run --rm -it -v "${PWD}:/app" aidge-livrable sh bench.sh viveris-test root@<board-ip>
 ```
 
 Inside the container:
