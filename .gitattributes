@@ -1,0 +1,16 @@
+# Fins de ligne Linux partout, même clonés sous Windows : ces fichiers tournent dans Docker et sur la carte.
+*.sh text eol=lf
+*.py text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.v text eol=lf
+*.cpp text eol=lf
+*.patch text eol=lf
+*.sha256 text eol=lf
+Makefile text eol=lf
+Dockerfile text eol=lf
+*.bin binary
+*.ais binary
+*.pt binary
+*.onnx binary
+*.png binary

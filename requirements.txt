@@ -1,0 +1,6 @@
+# Outils Python : décodage, préparation des poids et des images. PyTorch en version processeur suffit.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1+cpu ; platform_system == "Linux" and platform_machine == "x86_64"
+torch==2.9.1 ; platform_system != "Linux" or platform_machine != "x86_64"
+numpy==2.3.5
+pillow==12.0.0

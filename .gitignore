@@ -1,0 +1,11 @@
+build/
+resultats/
+__pycache__/
+fpga/sortie/
+fpga/simulation/obj/
+fpga/simulation/*.bin
+fpga/simulation/*.log
+
+# Clé SSH de la carte
+cle_carte*
+.venv/
