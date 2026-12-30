@@ -1,0 +1,14 @@
+[
+  {
+    "nom": "8 images d'exemple",
+    "images": "78ce9d247b900e0130000a9339183627cf59b34f8d3daa34fe1862dc8bf475c8",
+    "fpga": "1630aafe75b34b82f72f9b8eae073722053929f49f03a7a4516933c01b90a4c5",
+    "cpu": "0efc3900f174a74d3a024e3800097f2c426ed21a54d443b2e45d1474cca85ac2"
+  },
+  {
+    "nom": "jeu de test Viveris",
+    "images": "303f1e2064507c50a81d093ee4d0ed562d3f0b564b22a4cd4440a1842076b7aa",
+    "fpga": "a713d48a05bedf4e0e119a81edb035c467f7090774c595c65660d5f46f7fddaf",
+    "cpu": "72be683742758951d8364ef3db707ca556442d5a5c1549f9f834f63f2ff4844c"
+  }
+]
